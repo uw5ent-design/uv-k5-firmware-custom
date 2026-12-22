@@ -78,6 +78,9 @@ ifeq ($(ENABLE_OVERLAY),1)
 	OBJS += sram-overlay.o
 endif
 OBJS += external/printf/printf.o
+OBJS += sat/sat_mode.o
+OBJS += sat/sat_edit.o
+OBJS += sat/sat_proto.o
 
 # Drivers
 OBJS += driver/adc.o
